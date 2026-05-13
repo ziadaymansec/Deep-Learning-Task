@@ -1,0 +1,25 @@
+{
+  "model_key": "bilstm",
+  "model_name": "BiLSTM",
+  "vocab_size": 6686,
+  "max_len": 40,
+  "embedding_dim": 100,
+  "subject_classes": [
+    "artificial_intelligence",
+    "business_finance",
+    "general_education",
+    "graphic_design",
+    "language_humanities",
+    "math_statistics",
+    "musical_instruments",
+    "programming_development",
+    "science",
+    "web_development"
+  ],
+  "difficulty_classes": [
+    "easy",
+    "hard",
+    "medium",
+    "mixed"
+  ]
+}

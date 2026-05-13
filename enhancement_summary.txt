@@ -1,0 +1,25 @@
+Enhanced dataset: full_dataset_enhanced_with_splits.csv
+Rows: 22571
+
+Subjects:
+  web_development: 7173
+  business_finance: 7041
+  musical_instruments: 4210
+  graphic_design: 3582
+  general_education: 264
+  artificial_intelligence: 256
+  programming_development: 20
+  math_statistics: 14
+  science: 7
+  language_humanities: 4
+
+Difficulty:
+  mixed: 9541
+  easy: 8013
+  medium: 4727
+  hard: 290
+
+Data Split:
+  train: 18048
+  test: 2271
+  validation: 2252
